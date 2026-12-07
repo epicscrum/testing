@@ -1,0 +1,72 @@
+{
+  "name": "@epicscrum/testing",
+  "version": "1.0.0",
+  "description": "Standardized Vitest in-memory Firestore harness, Playwright BasePage POM + Double-Anchor waits, and adversarial SA boundary fixtures for @epicscrum/* apps.",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/cjs/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/types/index.d.ts",
+      "import": "./dist/esm/index.js",
+      "require": "./dist/cjs/index.js"
+    },
+    "./vitest": {
+      "types": "./dist/types/vitest.d.ts",
+      "import": "./dist/esm/vitest.js",
+      "require": "./dist/cjs/vitest.js"
+    },
+    "./playwright": {
+      "types": "./dist/types/playwright.d.ts",
+      "import": "./dist/esm/playwright.js",
+      "require": "./dist/cjs/playwright.js"
+    },
+    "./fixtures": {
+      "types": "./dist/types/fixtures.d.ts",
+      "import": "./dist/esm/fixtures.js",
+      "require": "./dist/cjs/fixtures.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "peerDependencies": {
+    "@playwright/test": ">=1.40.0",
+    "vitest": ">=2.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@playwright/test": {
+      "optional": true
+    },
+    "vitest": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.50.0",
+    "@types/node": "^20.17.0",
+    "typescript": "^5.6.0",
+    "vitest": "^3.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.esm.json && tsc -p tsconfig.cjs.json && node scripts/postbuild.mjs",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "prepublishOnly": "npm run typecheck && npm run test && npm run build"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/epicscrum/testing.git"
+  },
+  "author": "Colin Cullis",
+  "license": "UNLICENSED"
+}
