@@ -1,7 +1,7 @@
 import type { Locator, Page } from "@playwright/test";
-import { LOADING_INDICATOR_SELECTOR } from "./loading-indicator.selector";
+import { LOADING_INDICATOR_SELECTOR } from "./loading-indicator.selector.js";
 
-export { LOADING_INDICATOR_SELECTOR } from "./loading-indicator.selector";
+export { LOADING_INDICATOR_SELECTOR } from "./loading-indicator.selector.js";
 
 export const DEFAULT_SKELETON_TIMEOUT_MS = 15_000;
 export const DEFAULT_CONTENT_ANCHOR_TIMEOUT_MS = 20_000;

@@ -1,2 +1,2 @@
-export * from "./vitest";
-export * from "./fixtures";
+export * from "./vitest.js";
+export * from "./fixtures.js";
