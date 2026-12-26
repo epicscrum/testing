@@ -71,5 +71,5 @@
     "url": "git+https://github.com/epicscrum/testing.git"
   },
   "author": "Colin Cullis",
-  "license": "UNLICENSED"
+  "license": "MIT"
 }
