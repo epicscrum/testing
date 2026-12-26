@@ -27,7 +27,8 @@
       "types": "./dist/types/fixtures.d.ts",
       "import": "./dist/esm/fixtures.js",
       "require": "./dist/cjs/fixtures.js"
-    }
+    },
+    "./package.json": "./package.json"
   },
   "files": [
     "dist",
@@ -62,7 +63,8 @@
     "smoke": "node -e \"import('./dist/esm/index.js')\""
   },
   "publishConfig": {
-    "access": "public"
+    "access": "public",
+    "provenance": true
   },
   "repository": {
     "type": "git",
